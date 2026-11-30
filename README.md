@@ -11,6 +11,22 @@ Aplicación web completa de entrenamiento para **Electrotecnia** (nivel de parci
 - **Teoría integrada** — Resumen claro de las leyes, convenciones y motores.
 - **4 modos de práctica**: Examen, Estudio, Solo Errores y Adaptativo.
 
+## 📘 Guía de Centrales Eléctricas (NUEVA)
+
+**Archivo:** [`GUIA_CENTRALES_ELECTRICAS.md`](./GUIA_CENTRALES_ELECTRICAS.md)
+
+Guía completa y lista para el parcial con respuestas modelo detalladas para:
+
+- Central Nuclear (Atucha I/II, Embalse)
+- Central Hidroeléctrica (Yacyretá, Salto Grande, El Chocón…)
+- Solar Fotovoltaica (paneles)
+- Solar Térmica / CSP (espejos + caldero)
+- Central Térmica (ciclo combinado)
+- Parque Eólico
+
+Incluye las 4 preguntas típicas del examen (caracterizar, elementos, proceso de transformación, impacto ambiental) con lenguaje técnico correcto y ejemplos de Argentina.  
+**Si escribís poco o incompleto → desaprobás.** Esta guía te enseña exactamente cuánto y cómo escribir.
+
 ## Contenido del quiz
 - Leyes de Kirchhoff (nudos y mallas) con rigor
 - Convención de signos y corrientes negativas
